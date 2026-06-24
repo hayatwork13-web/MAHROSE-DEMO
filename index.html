@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MahRose Beauty Parlour | Luxury Ladies Salon & Bridal Studio</title>
+    <script>
+      // Shadow window.fetch with a writable property to prevent polyfills/libs
+      // from throwing "Cannot set property fetch of #<Window> which has only a getter"
+      try {
+        if (window.fetch) {
+          const _fetch = window.fetch;
+          Object.defineProperty(window, 'fetch', {
+            value: _fetch,
+            writable: true,
+            configurable: true,
+            enumerable: true
+          });
+        }
+      } catch (e) {
+        console.warn('Failed to shadow window.fetch:', e);
+      }
+    </script>
+  </head>
+  <body class="bg-[#FFF7FA] text-[#2C2C2C] antialiased overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

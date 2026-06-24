@@ -1,0 +1,6 @@
+{
+  "name": "MahRose Beauty Parlour",
+  "description": "Premium luxury ladies salon and bridal studio in Hyderabad, Sindh, Pakistan. Offering world-class bridal makeup, expert hair styling, treatments, and luxurious spa experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  
+  --color-primary-bg: #FFF7FA;
+  --color-secondary-bg: #FCECF3;
+  --color-accent-pink: #D96A9A;
+  --color-rose-gold: #C8899B;
+  --color-text-dark: #2C2C2C;
+  --color-text-muted: #6F6F6F;
+  --color-card-bg: #FFFFFF;
+  --color-border-pink: #F1D7E3;
+}
+
+/* Custom styles for luxury appearance */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-primary-bg);
+    color: var(--color-text-dark);
+  }
+}
+
+/* Glassmorphism card utility */
+.glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(241, 215, 227, 0.5);
+}
+
+.luxury-gradient {
+  background: linear-gradient(135deg, #FCECF3 0%, #FFF7FA 100%);
+}
+
+.accent-gradient {
+  background: linear-gradient(135deg, #D96A9A 0%, #C8899B 100%);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #C8899B 0%, #E2B6C3 100%);
+}
+
+.card-shadow {
+  box-shadow: 0 10px 30px -10px rgba(217, 106, 154, 0.15);
+}
+
+.border-subtle {
+  border-color: #F1D7E3;
+}
+
+.rose-gold-text {
+  color: #C8899B;
+}
+
+.accent-bg {
+  background-color: #D96A9A;
+}
+
+.ornament {
+  position: absolute;
+  border: 1px solid #F1D7E3;
+  border-radius: 50%;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* Sparkling animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Elegant custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF7FA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C8899B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D96A9A;
+}
+
